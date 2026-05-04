@@ -8,7 +8,7 @@ This project combines mobile data package prices from three Georgian telecom pro
 
 The script loads previously scraped Excel files from each provider and performs the following tasks:
 
-1. **Normalize country names**: Handles variations in country names (e.g., "აშშ" → "ამერიკა").
+1. **Normalize country names**: Handles variations in country names (e.g., "USa" → "America").
 2. **Standardize GB packages**: Converts all package sizes to a consistent format (1გბ, 2გბ, …, Unlimited).
 3. **Merge provider data**: Combines Globalcell, Mobinex, and Roamingo into one table.
 4. **Add blank separators**: Inserts a blank column after each GB group for readability.
